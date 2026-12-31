@@ -7,6 +7,6 @@ jobs:
   repo-info:
     runs-on: ubuntu-latest
     steps:
-      - name: print branch protection rule for main
+      - name: branch protection rule for main
         uses: actions/checkout@v4
         
